@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in · AlgoTradeBOT</title>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1220;color:#e6edf7;font:15px system-ui,-apple-system,sans-serif}
+  form{background:#121a29;border:1px solid #243149;border-radius:12px;padding:28px;width:min(340px,90vw);display:grid;gap:12px}
+  h1{font-size:18px;margin:0 0 4px} p{margin:0;color:#8a9bb8;font-size:13px}
+  label{display:grid;gap:4px;font-size:13px;color:#8a9bb8}
+  input{background:#0b1220;color:#e6edf7;border:1px solid #243149;border-radius:8px;padding:9px 10px;font:inherit}
+  button{background:#2f6fe4;color:#fff;border:0;border-radius:8px;padding:10px;font:inherit;font-weight:600;cursor:pointer}
+  button:disabled{opacity:.6}
+  #err{color:#ff8a8a;font-size:13px;min-height:1em}
+</style>
+</head>
+<body>
+<form id="f" autocomplete="on">
+  <div><h1>AlgoTradeBOT</h1><p>Sign in to continue. Decision-support only.</p></div>
+  <label>Username <input name="user" autocomplete="username" required autofocus></label>
+  <label>Password <input name="pass" type="password" autocomplete="current-password" required></label>
+  <button id="go">Sign in</button>
+  <div id="err" role="alert"></div>
+</form>
+<script>
+document.getElementById("f").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const f = e.target, btn = document.getElementById("go"), err = document.getElementById("err");
+  btn.disabled = true; err.textContent = "";
+  try {
+    const r = await fetch("/api/login", { method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ user: f.user.value, pass: f.pass.value }) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok) { location.replace("/"); return; }
+    err.textContent = j.error ?? "Sign-in failed";
+  } catch { err.textContent = "Could not reach the server"; }
+  btn.disabled = false; f.pass.value = "";
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,4190 @@
+{
+ "generated_at": "2026-12-20T09:56:51.198Z",
+ "data_source": "Yahoo Finance (NSE, delayed/research-grade)",
+ "regime": {
+  "score": 15,
+  "label": "Bullish",
+  "tradable": true,
+  "notes": []
+ },
+ "sectors": [
+  {
+   "sector": "Pharma",
+   "score": 15,
+   "breadth": 1,
+   "excess_63d_median": 0.0917,
+   "n": 8
+  },
+  {
+   "sector": "Banking",
+   "score": 11.9,
+   "breadth": 0.75,
+   "excess_63d_median": 0.046,
+   "n": 12
+  },
+  {
+   "sector": "IT",
+   "score": 11.5,
+   "breadth": 0.56,
+   "excess_63d_median": 0.073,
+   "n": 9
+  },
+  {
+   "sector": "Realty/Cement",
+   "score": 10.5,
+   "breadth": 0.67,
+   "excess_63d_median": 0.0098,
+   "n": 6
+  },
+  {
+   "sector": "Infra/Capital Goods",
+   "score": 10.2,
+   "breadth": 0.75,
+   "excess_63d_median": 0,
+   "n": 8
+  },
+  {
+   "sector": "Auto",
+   "score": 7.9,
+   "breadth": 0.5,
+   "excess_63d_median": -0.0319,
+   "n": 8
+  },
+  {
+   "sector": "FMCG",
+   "score": 7.8,
+   "breadth": 0.63,
+   "excess_63d_median": -0.0341,
+   "n": 8
+  },
+  {
+   "sector": "Consumer",
+   "score": 7.3,
+   "breadth": 0.67,
+   "excess_63d_median": -0.0699,
+   "n": 6
+  },
+  {
+   "sector": "Financials",
+   "score": 5.2,
+   "breadth": 0.45,
+   "excess_63d_median": -0.0839,
+   "n": 11
+  },
+  {
+   "sector": "Energy",
+   "score": 4,
+   "breadth": 0.4,
+   "excess_63d_median": -0.098,
+   "n": 10
+  },
+  {
+   "sector": "Metals",
+   "score": 1.8,
+   "breadth": 0.17,
+   "excess_63d_median": -0.1525,
+   "n": 6
+  }
+ ],
+ "counts": {
+  "Strong candidate": 0,
+  "Watchlist": 15,
+  "Observation": 20,
+  "Reject": 57
+ },
+ "candidates": [
+  {
+   "symbol": "ZYDUSLIFE",
+   "sector": "Pharma",
+   "score": 83.8,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 15,
+    "relative_strength": 18.5,
+    "technical": 18,
+    "volume": 9,
+    "risk_reward": 8.3
+   },
+   "plan": {
+    "entry": 1358.46,
+    "stop": 1254.79,
+    "target": 1462.13,
+    "risk_per_share": 103.67,
+    "rr": 1,
+    "stop_pct": 7.63,
+    "max_chase_price": 1375.74,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 1.0 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "MACD bullish",
+    "momentum rising",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 1339.3,
+    "rsi": 74.3,
+    "atr": 34.56,
+    "atr_pct": 2.58,
+    "rvol": 1,
+    "turnover": 1509361984.5,
+    "excess_63": 0.13,
+    "ret_63": 0.21,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "sector": "Pharma",
+   "score": 83.7,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 15,
+    "relative_strength": 17.6,
+    "technical": 16,
+    "volume": 15,
+    "risk_reward": 5.1
+   },
+   "plan": {
+    "entry": 2170.8,
+    "stop": 2024.56,
+    "target": 2176,
+    "risk_per_share": 146.24,
+    "rr": 0.04,
+    "stop_pct": 6.74,
+    "max_chase_price": 2195.17,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.0 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "MACD bullish",
+    "momentum rising",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 2170.8,
+    "rsi": 78.19,
+    "atr": 48.75,
+    "atr_pct": 2.25,
+    "rvol": 3.46,
+    "turnover": 3737921339.69,
+    "excess_63": 0.09,
+    "ret_63": 0.17,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "COFORGE",
+   "sector": "IT",
+   "score": 83.6,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 19.8,
+    "technical": 20,
+    "volume": 9,
+    "risk_reward": 8.3
+   },
+   "plan": {
+    "entry": 2330,
+    "stop": 2120.32,
+    "target": 2539.68,
+    "risk_per_share": 209.68,
+    "rr": 1,
+    "stop_pct": 9,
+    "max_chase_price": 2364.95,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 1.0 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 70 healthy",
+    "MACD bullish",
+    "momentum rising",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 2330,
+    "rsi": 69.63,
+    "atr": 69.89,
+    "atr_pct": 3,
+    "rvol": 0.32,
+    "turnover": 5455563913.5,
+    "excess_63": 0.24,
+    "ret_63": 0.32,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "sector": "Banking",
+   "score": 83.2,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 13.9,
+    "technical": 20,
+    "volume": 15,
+    "risk_reward": 7.4
+   },
+   "plan": {
+    "entry": 1015.45,
+    "stop": 929.49,
+    "target": 1077.85,
+    "risk_per_share": 85.96,
+    "rr": 0.73,
+    "stop_pct": 8.47,
+    "max_chase_price": 1029.78,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.7 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 65 healthy",
+    "MACD bullish",
+    "momentum rising",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 1015.45,
+    "rsi": 65.08,
+    "atr": 28.65,
+    "atr_pct": 2.82,
+    "rvol": 1.64,
+    "turnover": 2407021792.44,
+    "excess_63": -0.01,
+    "ret_63": 0.07,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "CIPLA",
+   "sector": "Pharma",
+   "score": 83.2,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 15,
+    "relative_strength": 17,
+    "technical": 16,
+    "volume": 15,
+    "risk_reward": 5.2
+   },
+   "plan": {
+    "entry": 1589.5,
+    "stop": 1490.17,
+    "target": 1594.9,
+    "risk_per_share": 99.33,
+    "rr": 0.05,
+    "stop_pct": 6.25,
+    "max_chase_price": 1606.06,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.1 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "MACD bullish",
+    "momentum rising",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 1589.5,
+    "rsi": 78.4,
+    "atr": 33.11,
+    "atr_pct": 2.08,
+    "rvol": 2.44,
+    "turnover": 2526289830.5,
+    "excess_63": 0.09,
+    "ret_63": 0.17,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "sector": "Pharma",
+   "score": 81.6,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 15,
+    "relative_strength": 18.7,
+    "technical": 15,
+    "volume": 9,
+    "risk_reward": 8.9
+   },
+   "plan": {
+    "entry": 1958.36,
+    "stop": 1844.29,
+    "target": 2091.63,
+    "risk_per_share": 114.06,
+    "rr": 1.17,
+    "stop_pct": 5.82,
+    "max_chase_price": 1980.57,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 1.2 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 63 healthy",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 1929.4,
+    "rsi": 62.93,
+    "atr": 44.42,
+    "atr_pct": 2.3,
+    "rvol": 1.1,
+    "turnover": 2053374350.82,
+    "excess_63": 0.09,
+    "ret_63": 0.17,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "BANKBARODA",
+   "sector": "Banking",
+   "score": 81.4,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 17.8,
+    "technical": 15,
+    "volume": 13,
+    "risk_reward": 8.7
+   },
+   "plan": {
+    "entry": 303,
+    "stop": 282.71,
+    "target": 325.5,
+    "risk_per_share": 20.29,
+    "rr": 1.11,
+    "stop_pct": 6.7,
+    "max_chase_price": 307.08,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 1.1 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 67 healthy",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 303,
+    "rsi": 67.14,
+    "atr": 8.17,
+    "atr_pct": 2.69,
+    "rvol": 1.27,
+    "turnover": 3189042630.57,
+    "excess_63": 0.21,
+    "ret_63": 0.29,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "sector": "Pharma",
+   "score": 80.7,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 15,
+    "relative_strength": 16.1,
+    "technical": 20,
+    "volume": 9,
+    "risk_reward": 5.6
+   },
+   "plan": {
+    "entry": 5264,
+    "stop": 4928.58,
+    "target": 5319.5,
+    "risk_per_share": 335.42,
+    "rr": 0.17,
+    "stop_pct": 6.37,
+    "max_chase_price": 5319.9,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.2 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 70 healthy",
+    "MACD bullish",
+    "momentum rising",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 5264,
+    "rsi": 69.72,
+    "atr": 111.81,
+    "atr_pct": 2.12,
+    "rvol": 0.71,
+    "turnover": 1759655662.75,
+    "excess_63": 0.01,
+    "ret_63": 0.09,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "DIVISLAB",
+   "sector": "Pharma",
+   "score": 78.8,
+   "rating": "Watchlist",
+   "setup": "Base",
+   "breakdown": {
+    "regime": 15,
+    "sector": 15,
+    "relative_strength": 20,
+    "technical": 12,
+    "volume": 9,
+    "risk_reward": 7.8
+   },
+   "plan": {
+    "entry": 12655,
+    "stop": 12199.25,
+    "target": 13039,
+    "risk_per_share": 455.75,
+    "rr": 0.84,
+    "stop_pct": 3.6,
+    "max_chase_price": 12806.92,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "R/R 0.8 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 66 healthy"
+   ],
+   "metrics": {
+    "close": 12655,
+    "rsi": 65.71,
+    "atr": 303.83,
+    "atr_pct": 2.4,
+    "rvol": 0.8,
+    "turnover": 6696227317,
+    "excess_63": 0.3,
+    "ret_63": 0.38,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "HDFCBANK",
+   "sector": "Banking",
+   "score": 76.6,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 16.7,
+    "technical": 15,
+    "volume": 9,
+    "risk_reward": 9
+   },
+   "plan": {
+    "entry": 887.19,
+    "stop": 843.61,
+    "target": 939.87,
+    "risk_per_share": 43.58,
+    "rr": 1.21,
+    "stop_pct": 4.91,
+    "max_chase_price": 895.97,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 1.2 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 66 healthy",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 876.45,
+    "rsi": 66.31,
+    "atr": 17.56,
+    "atr_pct": 2,
+    "rvol": 0.7,
+    "turnover": 26063377712.43,
+    "excess_63": 0.13,
+    "ret_63": 0.21,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "PNB",
+   "sector": "Banking",
+   "score": 76.4,
+   "rating": "Watchlist",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 19.6,
+    "technical": 15,
+    "volume": 7,
+    "risk_reward": 7.9
+   },
+   "plan": {
+    "entry": 149.1,
+    "stop": 140.54,
+    "target": 156.49,
+    "risk_per_share": 8.56,
+    "rr": 0.86,
+    "stop_pct": 5.74,
+    "max_chase_price": 151.25,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.9 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 57 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 148.7,
+    "rsi": 56.98,
+    "atr": 4.31,
+    "atr_pct": 2.9,
+    "rvol": 0.89,
+    "turnover": 3938173773.12,
+    "excess_63": 0.19,
+    "ret_63": 0.27,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "HAL",
+   "sector": "Infra/Capital Goods",
+   "score": 76.4,
+   "rating": "Watchlist",
+   "setup": "Base",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.2,
+    "relative_strength": 18.3,
+    "technical": 17,
+    "volume": 9,
+    "risk_reward": 6.9
+   },
+   "plan": {
+    "entry": 5561.5,
+    "stop": 5319.93,
+    "target": 5696,
+    "risk_per_share": 241.57,
+    "rr": 0.56,
+    "stop_pct": 4.34,
+    "max_chase_price": 5628.63,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "R/R 0.6 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 69 healthy",
+    "MACD bullish",
+    "momentum rising"
+   ],
+   "metrics": {
+    "close": 5561.5,
+    "rsi": 69.4,
+    "atr": 134.27,
+    "atr_pct": 2.41,
+    "rvol": 0.69,
+    "turnover": 3947769408.75,
+    "excess_63": 0.1,
+    "ret_63": 0.18,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "sector": "Banking",
+   "score": 75.9,
+   "rating": "Watchlist",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 18.9,
+    "technical": 15,
+    "volume": 9,
+    "risk_reward": 6.1
+   },
+   "plan": {
+    "entry": 528.03,
+    "stop": 501.7,
+    "target": 537.05,
+    "risk_per_share": 26.33,
+    "rr": 0.34,
+    "stop_pct": 4.99,
+    "max_chase_price": 533.63,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.3 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 61 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 520.85,
+    "rsi": 61.25,
+    "atr": 11.2,
+    "atr_pct": 2.15,
+    "rvol": 0.94,
+    "turnover": 7430081771.67,
+    "excess_63": 0.17,
+    "ret_63": 0.26,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TECHM",
+   "sector": "IT",
+   "score": 75.9,
+   "rating": "Watchlist",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 19.3,
+    "technical": 15,
+    "volume": 9,
+    "risk_reward": 6.1
+   },
+   "plan": {
+    "entry": 961.76,
+    "stop": 910.04,
+    "target": 978.9,
+    "risk_per_share": 51.72,
+    "rr": 0.33,
+    "stop_pct": 5.38,
+    "max_chase_price": 975.69,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.3 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 60 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 960.8,
+    "rsi": 59.57,
+    "atr": 27.85,
+    "atr_pct": 2.9,
+    "rvol": 0.99,
+    "turnover": 5002191408.67,
+    "excess_63": 0.15,
+    "ret_63": 0.23,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "BHEL",
+   "sector": "Infra/Capital Goods",
+   "score": 75.6,
+   "rating": "Watchlist",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.2,
+    "relative_strength": 15.9,
+    "technical": 20,
+    "volume": 9,
+    "risk_reward": 5.5
+   },
+   "plan": {
+    "entry": 458.06,
+    "stop": 420.93,
+    "target": 464,
+    "risk_per_share": 37.13,
+    "rr": 0.16,
+    "stop_pct": 8.11,
+    "max_chase_price": 464.25,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.2 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 63 healthy",
+    "MACD bullish",
+    "momentum rising",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 454.75,
+    "rsi": 62.94,
+    "atr": 12.38,
+    "atr_pct": 2.72,
+    "rvol": 0.75,
+    "turnover": 3616703132.63,
+    "excess_63": 0.03,
+    "ret_63": 0.11,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "LUPIN",
+   "sector": "Pharma",
+   "score": 74.9,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 15,
+    "relative_strength": 14.6,
+    "technical": 7,
+    "volume": 15,
+    "risk_reward": 8.3
+   },
+   "plan": {
+    "entry": 2285,
+    "stop": 2134.26,
+    "target": 2435.74,
+    "risk_per_share": 150.74,
+    "rr": 1,
+    "stop_pct": 6.6,
+    "max_chase_price": 2310.12,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "R/R 1.0 < 1.5",
+    "no valid setup"
+   ],
+   "reasons": [
+    "MACD bullish",
+    "momentum rising"
+   ],
+   "metrics": {
+    "close": 2285,
+    "rsi": 74.11,
+    "atr": 50.25,
+    "atr_pct": 2.2,
+    "rvol": 2.09,
+    "turnover": 1408373451.31,
+    "excess_63": 0.04,
+    "ret_63": 0.12,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "DLF",
+   "sector": "Realty/Cement",
+   "score": 74.3,
+   "rating": "Observation",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.5,
+    "relative_strength": 19.1,
+    "technical": 15,
+    "volume": 9,
+    "risk_reward": 5.7
+   },
+   "plan": {
+    "entry": 808.81,
+    "stop": 773.39,
+    "target": 816,
+    "risk_per_share": 35.42,
+    "rr": 0.2,
+    "stop_pct": 4.38,
+    "max_chase_price": 818.22,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.2 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 55 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 793,
+    "rsi": 55.14,
+    "atr": 18.83,
+    "atr_pct": 2.37,
+    "rvol": 2.32,
+    "turnover": 2043696223.22,
+    "excess_63": 0.19,
+    "ret_63": 0.27,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "PERSISTENT",
+   "sector": "IT",
+   "score": 74.2,
+   "rating": "Observation",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 18,
+    "technical": 15,
+    "volume": 9,
+    "risk_reward": 5.7
+   },
+   "plan": {
+    "entry": 6511.5,
+    "stop": 6100.1,
+    "target": 6599,
+    "risk_per_share": 411.4,
+    "rr": 0.21,
+    "stop_pct": 6.32,
+    "max_chase_price": 6601.3,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.2 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 59 healthy",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 6429,
+    "rsi": 58.97,
+    "atr": 179.6,
+    "atr_pct": 2.79,
+    "rvol": 0.98,
+    "turnover": 2874437504.25,
+    "excess_63": 0.1,
+    "ret_63": 0.18,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "LT",
+   "sector": "Infra/Capital Goods",
+   "score": 74.1,
+   "rating": "Observation",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.2,
+    "relative_strength": 13.7,
+    "technical": 20,
+    "volume": 9,
+    "risk_reward": 6.2
+   },
+   "plan": {
+    "entry": 4362.26,
+    "stop": 4143.75,
+    "target": 4440,
+    "risk_per_share": 218.5,
+    "rr": 0.36,
+    "stop_pct": 5.01,
+    "max_chase_price": 4398.68,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.4 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 70 healthy",
+    "MACD bullish",
+    "momentum rising",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 4324.8,
+    "rsi": 69.71,
+    "atr": 72.83,
+    "atr_pct": 1.68,
+    "rvol": 1.13,
+    "turnover": 6573802567.5,
+    "excess_63": 0.05,
+    "ret_63": 0.14,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "SBIN",
+   "sector": "Banking",
+   "score": 71.6,
+   "rating": "Observation",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 13.5,
+    "technical": 15,
+    "volume": 6,
+    "risk_reward": 10.2
+   },
+   "plan": {
+    "entry": 1113.11,
+    "stop": 1064.37,
+    "target": 1189.07,
+    "risk_per_share": 48.74,
+    "rr": 1.56,
+    "stop_pct": 4.38,
+    "max_chase_price": 1125.77,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 53 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 1112,
+    "rsi": 52.75,
+    "atr": 25.32,
+    "atr_pct": 2.28,
+    "rvol": 1.1,
+    "turnover": 12940678106.39,
+    "excess_63": 0.04,
+    "ret_63": 0.12,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TCS",
+   "sector": "IT",
+   "score": 70.7,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 16.5,
+    "technical": 5,
+    "volume": 11,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 2540,
+    "stop": 2427.82,
+    "target": 2764.37,
+    "risk_per_share": 112.18,
+    "rr": 2,
+    "stop_pct": 4.42,
+    "max_chase_price": 2577.39,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200"
+   ],
+   "metrics": {
+    "close": 2540,
+    "rsi": 49.73,
+    "atr": 74.79,
+    "atr_pct": 2.94,
+    "rvol": 1.11,
+    "turnover": 9613658670.5,
+    "excess_63": 0.08,
+    "ret_63": 0.16,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "EICHERMOT",
+   "sector": "Auto",
+   "score": 70.6,
+   "rating": "Observation",
+   "setup": "Breakout",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.9,
+    "relative_strength": 15.4,
+    "technical": 15,
+    "volume": 9,
+    "risk_reward": 8.3
+   },
+   "plan": {
+    "entry": 8533.53,
+    "stop": 7998.16,
+    "target": 9068.89,
+    "risk_per_share": 535.36,
+    "rr": 1,
+    "stop_pct": 6.27,
+    "max_chase_price": 8622.75,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 1.0 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 66 healthy",
+    "20d-high breakout zone"
+   ],
+   "metrics": {
+    "close": 8411,
+    "rsi": 66.27,
+    "atr": 178.45,
+    "atr_pct": 2.12,
+    "rvol": 0.79,
+    "turnover": 3499682286.5,
+    "excess_63": 0.04,
+    "ret_63": 0.12,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "DRREDDY",
+   "sector": "Pharma",
+   "score": 70.1,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 15,
+    "relative_strength": 16.3,
+    "technical": 7,
+    "volume": 7,
+    "risk_reward": 9.8
+   },
+   "plan": {
+    "entry": 1385.7,
+    "stop": 1339.78,
+    "target": 1452.3,
+    "risk_per_share": 45.92,
+    "rr": 1.45,
+    "stop_pct": 3.31,
+    "max_chase_price": 1401.01,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "R/R 1.4 < 1.5",
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200",
+    "RSI 52 healthy"
+   ],
+   "metrics": {
+    "close": 1385.7,
+    "rsi": 51.52,
+    "atr": 30.61,
+    "atr_pct": 2.21,
+    "rvol": 0.95,
+    "turnover": 2763158748.43,
+    "excess_63": 0.13,
+    "ret_63": 0.22,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ICICIBANK",
+   "sector": "Banking",
+   "score": 69.9,
+   "rating": "Observation",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 17.4,
+    "technical": 15,
+    "volume": 4,
+    "risk_reward": 6.6
+   },
+   "plan": {
+    "entry": 1661.16,
+    "stop": 1612.22,
+    "target": 1685.1,
+    "risk_per_share": 48.94,
+    "rr": 0.49,
+    "stop_pct": 2.95,
+    "max_chase_price": 1677.47,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 0.5 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 54 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 1636.3,
+    "rsi": 54.14,
+    "atr": 32.63,
+    "atr_pct": 1.99,
+    "rvol": 0.64,
+    "turnover": 21656875433.7,
+    "excess_63": 0.12,
+    "ret_63": 0.2,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "sector": "Financials",
+   "score": 69.6,
+   "rating": "Observation",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 13,
+    "technical": 15,
+    "volume": 11,
+    "risk_reward": 10.4
+   },
+   "plan": {
+    "entry": 1089.09,
+    "stop": 1036.46,
+    "target": 1174.77,
+    "risk_per_share": 52.63,
+    "rr": 1.63,
+    "stop_pct": 4.83,
+    "max_chase_price": 1103.37,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 53 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 1088,
+    "rsi": 52.96,
+    "atr": 28.56,
+    "atr_pct": 2.63,
+    "rvol": 1.27,
+    "turnover": 7989982772.85,
+    "excess_63": 0,
+    "ret_63": 0.08,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ABB",
+   "sector": "Infra/Capital Goods",
+   "score": 69.2,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.2,
+    "relative_strength": 12.2,
+    "technical": 13,
+    "volume": 9,
+    "risk_reward": 9.8
+   },
+   "plan": {
+    "entry": 7507.5,
+    "stop": 7219.75,
+    "target": 7924.5,
+    "risk_per_share": 287.75,
+    "rr": 1.45,
+    "stop_pct": 3.83,
+    "max_chase_price": 7603.42,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "R/R 1.4 < 1.5",
+    "no valid setup"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 62 healthy",
+    "MACD bullish"
+   ],
+   "metrics": {
+    "close": 7507.5,
+    "rsi": 62.32,
+    "atr": 191.84,
+    "atr_pct": 2.56,
+    "rvol": 1.2,
+    "turnover": 1681537216.5,
+    "excess_63": -0.01,
+    "ret_63": 0.08,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "HCLTECH",
+   "sector": "IT",
+   "score": 67.4,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 17.2,
+    "technical": 5,
+    "volume": 9,
+    "risk_reward": 9.7
+   },
+   "plan": {
+    "entry": 1446.1,
+    "stop": 1376.27,
+    "target": 1585.76,
+    "risk_per_share": 69.83,
+    "rr": 2,
+    "stop_pct": 4.83,
+    "max_chase_price": 1469.38,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200"
+   ],
+   "metrics": {
+    "close": 1446.1,
+    "rsi": 49.36,
+    "atr": 46.55,
+    "atr_pct": 3.22,
+    "rvol": 0.68,
+    "turnover": 5012857038.42,
+    "excess_63": 0.07,
+    "ret_63": 0.15,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "SIEMENS",
+   "sector": "Infra/Capital Goods",
+   "score": 67.2,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.2,
+    "relative_strength": 9.1,
+    "technical": 13,
+    "volume": 9,
+    "risk_reward": 10.9
+   },
+   "plan": {
+    "entry": 3757.3,
+    "stop": 3574.27,
+    "target": 4079.26,
+    "risk_per_share": 183.03,
+    "rr": 1.76,
+    "stop_pct": 4.87,
+    "max_chase_price": 3810.96,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 58 healthy",
+    "MACD bullish"
+   ],
+   "metrics": {
+    "close": 3757.3,
+    "rsi": 57.85,
+    "atr": 107.32,
+    "atr_pct": 2.86,
+    "rvol": 1.11,
+    "turnover": 756510982.93,
+    "excess_63": -0.08,
+    "ret_63": 0,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "M&M",
+   "sector": "Auto",
+   "score": 66.7,
+   "rating": "Observation",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.9,
+    "relative_strength": 15.2,
+    "technical": 15,
+    "volume": 4,
+    "risk_reward": 9.6
+   },
+   "plan": {
+    "entry": 3493.09,
+    "stop": 3316.98,
+    "target": 3736.95,
+    "risk_per_share": 176.11,
+    "rr": 1.38,
+    "stop_pct": 5.04,
+    "max_chase_price": 3533.73,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 1.4 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 58 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 3462,
+    "rsi": 57.54,
+    "atr": 81.29,
+    "atr_pct": 2.35,
+    "rvol": 0.96,
+    "turnover": 7284651535.4,
+    "excess_63": 0.05,
+    "ret_63": 0.13,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TATACONSUM",
+   "sector": "FMCG",
+   "score": 65.8,
+   "rating": "Observation",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.8,
+    "relative_strength": 15,
+    "technical": 15,
+    "volume": 4,
+    "risk_reward": 9
+   },
+   "plan": {
+    "entry": 1170.87,
+    "stop": 1107.82,
+    "target": 1247.43,
+    "risk_per_share": 63.05,
+    "rr": 1.21,
+    "stop_pct": 5.38,
+    "max_chase_price": 1183.63,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "R/R 1.2 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 62 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 1166.2,
+    "rsi": 61.79,
+    "atr": 25.52,
+    "atr_pct": 2.19,
+    "rvol": 0.86,
+    "turnover": 1156218874,
+    "excess_63": 0.08,
+    "ret_63": 0.17,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "AXISBANK",
+   "sector": "Banking",
+   "score": 65.3,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 14.1,
+    "technical": 7,
+    "volume": 7,
+    "risk_reward": 10.3
+   },
+   "plan": {
+    "entry": 1405.4,
+    "stop": 1358.05,
+    "target": 1481,
+    "risk_per_share": 47.35,
+    "rr": 1.6,
+    "stop_pct": 3.37,
+    "max_chase_price": 1421.18,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200",
+    "RSI 52 healthy"
+   ],
+   "metrics": {
+    "close": 1405.4,
+    "rsi": 51.65,
+    "atr": 31.56,
+    "atr_pct": 2.25,
+    "rvol": 1.02,
+    "turnover": 8515746888.32,
+    "excess_63": 0.05,
+    "ret_63": 0.13,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "GRASIM",
+   "sector": "Realty/Cement",
+   "score": 63.7,
+   "rating": "Observation",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.5,
+    "relative_strength": 7.2,
+    "technical": 15,
+    "volume": 7,
+    "risk_reward": 9
+   },
+   "plan": {
+    "entry": 3171.17,
+    "stop": 2988.06,
+    "target": 3388.83,
+    "risk_per_share": 183.11,
+    "rr": 1.19,
+    "stop_pct": 5.77,
+    "max_chase_price": 3207.45,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "R/R 1.2 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 53 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 3136.8,
+    "rsi": 52.66,
+    "atr": 72.56,
+    "atr_pct": 2.31,
+    "rvol": 0.78,
+    "turnover": 1869918971.91,
+    "excess_63": -0.1,
+    "ret_63": -0.02,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ITC",
+   "sector": "FMCG",
+   "score": 62,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.8,
+    "relative_strength": 14.8,
+    "technical": 4,
+    "volume": 11,
+    "risk_reward": 9.4
+   },
+   "plan": {
+    "entry": 305,
+    "stop": 290.61,
+    "target": 324.02,
+    "risk_per_share": 14.39,
+    "rr": 1.32,
+    "stop_pct": 4.72,
+    "max_chase_price": 308.17,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "R/R 1.3 < 1.5",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 60 healthy"
+   ],
+   "metrics": {
+    "close": 305,
+    "rsi": 59.88,
+    "atr": 6.34,
+    "atr_pct": 2.08,
+    "rvol": 1.34,
+    "turnover": 4427448363.88,
+    "excess_63": 0.07,
+    "ret_63": 0.15,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "sector": "Realty/Cement",
+   "score": 61.5,
+   "rating": "Observation",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.5,
+    "relative_strength": 13.3,
+    "technical": 5,
+    "volume": 6,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 12119,
+    "stop": 11737.56,
+    "target": 12881.87,
+    "risk_per_share": 381.44,
+    "rr": 2,
+    "stop_pct": 3.15,
+    "max_chase_price": 12246.15,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200"
+   ],
+   "metrics": {
+    "close": 12119,
+    "rsi": 49.28,
+    "atr": 254.29,
+    "atr_pct": 2.1,
+    "rvol": 1.1,
+    "turnover": 3110731866,
+    "excess_63": 0.05,
+    "ret_63": 0.13,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "sector": "Metals",
+   "score": 60.3,
+   "rating": "Observation",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 1.8,
+    "relative_strength": 10.9,
+    "technical": 15,
+    "volume": 9,
+    "risk_reward": 8.6
+   },
+   "plan": {
+    "entry": 1326.73,
+    "stop": 1286.5,
+    "target": 1370,
+    "risk_per_share": 40.23,
+    "rr": 1.08,
+    "stop_pct": 3.03,
+    "max_chase_price": 1340.14,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "R/R 1.1 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 53 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 1325.4,
+    "rsi": 52.98,
+    "atr": 26.82,
+    "atr_pct": 2.02,
+    "rvol": 0.77,
+    "turnover": 2090511393.61,
+    "excess_63": -0.02,
+    "ret_63": 0.06,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "sector": "Auto",
+   "score": 59.7,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.9,
+    "relative_strength": 15.7,
+    "technical": 5,
+    "volume": 6,
+    "risk_reward": 10.1
+   },
+   "plan": {
+    "entry": 4350.3,
+    "stop": 4163.51,
+    "target": 4636.1,
+    "risk_per_share": 186.79,
+    "rr": 1.53,
+    "stop_pct": 4.29,
+    "max_chase_price": 4412.56,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200"
+   ],
+   "metrics": {
+    "close": 4350.3,
+    "rsi": 47.49,
+    "atr": 124.52,
+    "atr_pct": 2.86,
+    "rvol": 1.14,
+    "turnover": 3105476142.1,
+    "excess_63": 0,
+    "ret_63": 0.08,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "PIDILITIND",
+   "sector": "Consumer",
+   "score": 59.4,
+   "rating": "Reject",
+   "setup": "Pullback",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.3,
+    "relative_strength": 10.2,
+    "technical": 15,
+    "volume": 4,
+    "risk_reward": 7.9
+   },
+   "plan": {
+    "entry": 1621.62,
+    "stop": 1524.05,
+    "target": 1707.5,
+    "risk_per_share": 97.57,
+    "rr": 0.88,
+    "stop_pct": 6.02,
+    "max_chase_price": 1639.52,
+    "trigger": "buy-stop above entry"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "R/R 0.9 < 1.5"
+   ],
+   "reasons": [
+    "full EMA stack up",
+    "RSI 54 healthy",
+    "pullback to EMA20 holding"
+   ],
+   "metrics": {
+    "close": 1602.3,
+    "rsi": 53.69,
+    "atr": 35.8,
+    "atr_pct": 2.23,
+    "rvol": 0.72,
+    "turnover": 1245569118.5,
+    "excess_63": -0.04,
+    "ret_63": 0.04,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "WIPRO",
+   "sector": "IT",
+   "score": 58.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 11.7,
+    "technical": 0,
+    "volume": 9,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 186.8,
+    "stop": 179.07,
+    "target": 202.25,
+    "risk_per_share": 7.73,
+    "rr": 2,
+    "stop_pct": 4.14,
+    "max_chase_price": 189.38,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 186.8,
+    "rsi": 41.85,
+    "atr": 5.15,
+    "atr_pct": 2.76,
+    "rvol": 0.77,
+    "turnover": 1980458591.72,
+    "excess_63": 0.04,
+    "ret_63": 0.12,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "SHREECEM",
+   "sector": "Realty/Cement",
+   "score": 58.5,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.5,
+    "relative_strength": 8.3,
+    "technical": 0,
+    "volume": 13,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 23410,
+    "stop": 22588.32,
+    "target": 25053.36,
+    "risk_per_share": 821.68,
+    "rr": 2,
+    "stop_pct": 3.51,
+    "max_chase_price": 23683.89,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 23410,
+    "rsi": 38.76,
+    "atr": 547.79,
+    "atr_pct": 2.34,
+    "rvol": 1.63,
+    "turnover": 395704430,
+    "excess_63": -0.01,
+    "ret_63": 0.07,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "NESTLEIND",
+   "sector": "FMCG",
+   "score": 58.1,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.8,
+    "relative_strength": 4.8,
+    "technical": 9,
+    "volume": 11,
+    "risk_reward": 10.5
+   },
+   "plan": {
+    "entry": 1318.1,
+    "stop": 1267.02,
+    "target": 1403.04,
+    "risk_per_share": 51.08,
+    "rr": 1.66,
+    "stop_pct": 3.88,
+    "max_chase_price": 1332.26,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 56 healthy",
+    "MACD bullish",
+    "momentum rising"
+   ],
+   "metrics": {
+    "close": 1318.1,
+    "rsi": 55.87,
+    "atr": 28.31,
+    "atr_pct": 2.15,
+    "rvol": 1.22,
+    "turnover": 1442656348.42,
+    "excess_63": -0.13,
+    "ret_63": -0.05,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "AUBANK",
+   "sector": "Banking",
+   "score": 57.5,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 3.9,
+    "technical": 2,
+    "volume": 13,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 958.3,
+    "stop": 918.87,
+    "target": 1037.15,
+    "risk_per_share": 39.43,
+    "rr": 2,
+    "stop_pct": 4.11,
+    "max_chase_price": 971.44,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 958.3,
+    "rsi": 47.62,
+    "atr": 26.28,
+    "atr_pct": 2.74,
+    "rvol": 1.78,
+    "turnover": 1932726887.17,
+    "excess_63": -0.15,
+    "ret_63": -0.07,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "sector": "FMCG",
+   "score": 57.5,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.8,
+    "relative_strength": 12,
+    "technical": 4,
+    "volume": 7,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 2177.6,
+    "stop": 2108.92,
+    "target": 2314.97,
+    "risk_per_share": 68.68,
+    "rr": 2,
+    "stop_pct": 3.15,
+    "max_chase_price": 2200.49,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 59 healthy"
+   ],
+   "metrics": {
+    "close": 2177.6,
+    "rsi": 59.49,
+    "atr": 45.79,
+    "atr_pct": 2.1,
+    "rvol": 0.55,
+    "turnover": 4181933786.61,
+    "excess_63": 0.03,
+    "ret_63": 0.11,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "sector": "Financials",
+   "score": 57.3,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 12.6,
+    "technical": 7,
+    "volume": 7,
+    "risk_reward": 10.5
+   },
+   "plan": {
+    "entry": 596.7,
+    "stop": 569.44,
+    "target": 641.82,
+    "risk_per_share": 27.26,
+    "rr": 1.66,
+    "stop_pct": 4.57,
+    "max_chase_price": 604.22,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 56 healthy",
+    "MACD bullish"
+   ],
+   "metrics": {
+    "close": 596.7,
+    "rsi": 55.5,
+    "atr": 15.04,
+    "atr_pct": 2.52,
+    "rvol": 0.73,
+    "turnover": 1464322247.67,
+    "excess_63": 0.04,
+    "ret_63": 0.13,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TRENT",
+   "sector": "Consumer",
+   "score": 57.2,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.3,
+    "relative_strength": 14.3,
+    "technical": 5,
+    "volume": 4,
+    "risk_reward": 11.6
+   },
+   "plan": {
+    "entry": 3195.9,
+    "stop": 3059.56,
+    "target": 3465,
+    "risk_per_share": 136.34,
+    "rr": 1.97,
+    "stop_pct": 4.27,
+    "max_chase_price": 3241.35,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200"
+   ],
+   "metrics": {
+    "close": 3195.9,
+    "rsi": 48.89,
+    "atr": 90.9,
+    "atr_pct": 2.84,
+    "rvol": 11.96,
+    "turnover": 2630104156.72,
+    "excess_63": 0.07,
+    "ret_63": 0.15,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "GAIL",
+   "sector": "Energy",
+   "score": 56.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 12.8,
+    "technical": 5,
+    "volume": 9,
+    "risk_reward": 11.1
+   },
+   "plan": {
+    "entry": 189.53,
+    "stop": 182.12,
+    "target": 203,
+    "risk_per_share": 7.41,
+    "rr": 1.82,
+    "stop_pct": 3.91,
+    "max_chase_price": 192,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200"
+   ],
+   "metrics": {
+    "close": 189.53,
+    "rsi": 49.72,
+    "atr": 4.94,
+    "atr_pct": 2.61,
+    "rvol": 0.81,
+    "turnover": 2233021189.93,
+    "excess_63": 0.03,
+    "ret_63": 0.11,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "BEL",
+   "sector": "Infra/Capital Goods",
+   "score": 56.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.2,
+    "relative_strength": 11.3,
+    "technical": 4,
+    "volume": 7,
+    "risk_reward": 9.4
+   },
+   "plan": {
+    "entry": 419.2,
+    "stop": 400.1,
+    "target": 444.43,
+    "risk_per_share": 19.1,
+    "rr": 1.32,
+    "stop_pct": 4.56,
+    "max_chase_price": 423.4,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "R/R 1.3 < 1.5",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 57 healthy"
+   ],
+   "metrics": {
+    "close": 419.2,
+    "rsi": 57.38,
+    "atr": 8.41,
+    "atr_pct": 2.01,
+    "rvol": 0.66,
+    "turnover": 4111195982.67,
+    "excess_63": 0.01,
+    "ret_63": 0.09,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "IOC",
+   "sector": "Energy",
+   "score": 56.4,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 10.7,
+    "technical": 4,
+    "volume": 11,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 145,
+    "stop": 140.19,
+    "target": 154.62,
+    "risk_per_share": 4.81,
+    "rr": 2,
+    "stop_pct": 3.32,
+    "max_chase_price": 146.6,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 53 healthy"
+   ],
+   "metrics": {
+    "close": 145,
+    "rsi": 52.74,
+    "atr": 3.21,
+    "atr_pct": 2.21,
+    "rvol": 1.1,
+    "turnover": 1668970155.86,
+    "excess_63": -0.01,
+    "ret_63": 0.08,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ICICIGI",
+   "sector": "Financials",
+   "score": 56,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 11.1,
+    "technical": 0,
+    "volume": 13,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 1650,
+    "stop": 1593.37,
+    "target": 1763.26,
+    "risk_per_share": 56.63,
+    "rr": 2,
+    "stop_pct": 3.43,
+    "max_chase_price": 1668.88,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 1650,
+    "rsi": 43.48,
+    "atr": 37.75,
+    "atr_pct": 2.29,
+    "rvol": 1.3,
+    "turnover": 844235220.87,
+    "excess_63": 0.06,
+    "ret_63": 0.15,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "MPHASIS",
+   "sector": "IT",
+   "score": 55,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 9.8,
+    "technical": 2,
+    "volume": 7,
+    "risk_reward": 9.7
+   },
+   "plan": {
+    "entry": 2394.6,
+    "stop": 2270.27,
+    "target": 2643.26,
+    "risk_per_share": 124.33,
+    "rr": 2,
+    "stop_pct": 5.19,
+    "max_chase_price": 2436.04,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 2394.6,
+    "rsi": 45.89,
+    "atr": 82.89,
+    "atr_pct": 3.46,
+    "rvol": 1.83,
+    "turnover": 2319604731.06,
+    "excess_63": -0.05,
+    "ret_63": 0.03,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "MARUTI",
+   "sector": "Auto",
+   "score": 55,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.9,
+    "relative_strength": 12.4,
+    "technical": 4,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 13576,
+    "stop": 13116.64,
+    "target": 14494.71,
+    "risk_per_share": 459.36,
+    "rr": 2,
+    "stop_pct": 3.38,
+    "max_chase_price": 13729.12,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 57 healthy"
+   ],
+   "metrics": {
+    "close": 13576,
+    "rsi": 56.6,
+    "atr": 306.24,
+    "atr_pct": 2.26,
+    "rvol": 0.52,
+    "turnover": 5073331287.5,
+    "excess_63": 0.03,
+    "ret_63": 0.12,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "LTIM",
+   "sector": "IT",
+   "score": 53.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 8.7,
+    "technical": 0,
+    "volume": 9,
+    "risk_reward": 9.7
+   },
+   "plan": {
+    "entry": 4161.2,
+    "stop": 3959.15,
+    "target": 4565.31,
+    "risk_per_share": 202.05,
+    "rr": 2,
+    "stop_pct": 4.86,
+    "max_chase_price": 4228.55,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 4161.2,
+    "rsi": 41.66,
+    "atr": 134.7,
+    "atr_pct": 3.24,
+    "rvol": 0.98,
+    "turnover": 1613677822.11,
+    "excess_63": -0.1,
+    "ret_63": -0.02,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "INFY",
+   "sector": "IT",
+   "score": 53.2,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.5,
+    "relative_strength": 8,
+    "technical": 0,
+    "volume": 9,
+    "risk_reward": 9.7
+   },
+   "plan": {
+    "entry": 1098.9,
+    "stop": 1047.19,
+    "target": 1202.32,
+    "risk_per_share": 51.71,
+    "rr": 2,
+    "stop_pct": 4.71,
+    "max_chase_price": 1116.14,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 1098.9,
+    "rsi": 39.71,
+    "atr": 34.47,
+    "atr_pct": 3.14,
+    "rvol": 0.82,
+    "turnover": 13227657929.31,
+    "excess_63": -0.04,
+    "ret_63": 0.04,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "sector": "Auto",
+   "score": 53.2,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.9,
+    "relative_strength": 10,
+    "technical": 2,
+    "volume": 7,
+    "risk_reward": 11.3
+   },
+   "plan": {
+    "entry": 5338,
+    "stop": 5085.87,
+    "target": 5813.57,
+    "risk_per_share": 252.13,
+    "rr": 1.89,
+    "stop_pct": 4.72,
+    "max_chase_price": 5417.26,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 5338,
+    "rsi": 47.49,
+    "atr": 158.52,
+    "atr_pct": 2.97,
+    "rvol": 0.57,
+    "turnover": 3837806808,
+    "excess_63": -0.06,
+    "ret_63": 0.02,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "CANBK",
+   "sector": "Banking",
+   "score": 53.1,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 8.5,
+    "technical": 2,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 129.55,
+    "stop": 123.9,
+    "target": 140.85,
+    "risk_per_share": 5.65,
+    "rr": 2,
+    "stop_pct": 4.36,
+    "max_chase_price": 131.43,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 129.55,
+    "rsi": 48.94,
+    "atr": 3.77,
+    "atr_pct": 2.91,
+    "rvol": 0.9,
+    "turnover": 3411232143.42,
+    "excess_63": -0.03,
+    "ret_63": 0.05,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "VBL",
+   "sector": "FMCG",
+   "score": 52.7,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.8,
+    "relative_strength": 5.9,
+    "technical": 4,
+    "volume": 11,
+    "risk_reward": 9
+   },
+   "plan": {
+    "entry": 436,
+    "stop": 405.33,
+    "target": 472.89,
+    "risk_per_share": 30.67,
+    "rr": 1.2,
+    "stop_pct": 7.04,
+    "max_chase_price": 442.15,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "R/R 1.2 < 1.5",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 55 healthy"
+   ],
+   "metrics": {
+    "close": 436,
+    "rsi": 54.74,
+    "atr": 12.3,
+    "atr_pct": 2.82,
+    "rvol": 1.12,
+    "turnover": 1787360355.45,
+    "excess_63": -0.02,
+    "ret_63": 0.06,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "BPCL",
+   "sector": "Energy",
+   "score": 52.7,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 5,
+    "technical": 2,
+    "volume": 15,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 297.2,
+    "stop": 286.18,
+    "target": 319.23,
+    "risk_per_share": 11.02,
+    "rr": 2,
+    "stop_pct": 3.71,
+    "max_chase_price": 300.87,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 297.2,
+    "rsi": 46.95,
+    "atr": 7.34,
+    "atr_pct": 2.47,
+    "rvol": 1.99,
+    "turnover": 1219785601.25,
+    "excess_63": -0.1,
+    "ret_63": -0.02,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "GODREJPROP",
+   "sector": "Realty/Cement",
+   "score": 52.7,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.5,
+    "relative_strength": 11.5,
+    "technical": 2,
+    "volume": 4,
+    "risk_reward": 9.7
+   },
+   "plan": {
+    "entry": 1844.7,
+    "stop": 1748.95,
+    "target": 2036.19,
+    "risk_per_share": 95.75,
+    "rr": 2,
+    "stop_pct": 5.19,
+    "max_chase_price": 1876.62,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 1844.7,
+    "rsi": 49.4,
+    "atr": 63.83,
+    "atr_pct": 3.46,
+    "rvol": 0.99,
+    "turnover": 1393229790.19,
+    "excess_63": 0.03,
+    "ret_63": 0.11,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "HINDALCO",
+   "sector": "Metals",
+   "score": 51.8,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 1.8,
+    "relative_strength": 4.6,
+    "technical": 9,
+    "volume": 11,
+    "risk_reward": 10.4
+   },
+   "plan": {
+    "entry": 925.6,
+    "stop": 886.15,
+    "target": 989.24,
+    "risk_per_share": 39.45,
+    "rr": 1.61,
+    "stop_pct": 4.26,
+    "max_chase_price": 936.21,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 52 healthy",
+    "MACD bullish",
+    "momentum rising"
+   ],
+   "metrics": {
+    "close": 925.6,
+    "rsi": 51.93,
+    "atr": 21.21,
+    "atr_pct": 2.29,
+    "rvol": 1.32,
+    "turnover": 5649713922.92,
+    "excess_63": -0.13,
+    "ret_63": -0.05,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "BRITANNIA",
+   "sector": "FMCG",
+   "score": 51.6,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.8,
+    "relative_strength": 6.1,
+    "technical": 4,
+    "volume": 7,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 4898.2,
+    "stop": 4726.19,
+    "target": 5242.21,
+    "risk_per_share": 172.01,
+    "rr": 2,
+    "stop_pct": 3.51,
+    "max_chase_price": 4955.54,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 50 healthy"
+   ],
+   "metrics": {
+    "close": 4898.2,
+    "rsi": 50.32,
+    "atr": 114.67,
+    "atr_pct": 2.34,
+    "rvol": 0.95,
+    "turnover": 1725355428.5,
+    "excess_63": -0.1,
+    "ret_63": -0.02,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "sector": "Banking",
+   "score": 51.5,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 8.9,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 343,
+    "stop": 329.02,
+    "target": 370.96,
+    "risk_per_share": 13.98,
+    "rr": 2,
+    "stop_pct": 4.08,
+    "max_chase_price": 347.66,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 343,
+    "rsi": 42.78,
+    "atr": 9.32,
+    "atr_pct": 2.72,
+    "rvol": 1.76,
+    "turnover": 2600565930.7,
+    "excess_63": -0.08,
+    "ret_63": 0,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "sector": "Banking",
+   "score": 51.3,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 11.9,
+    "relative_strength": 6.7,
+    "technical": 2,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 81.47,
+    "stop": 78.07,
+    "target": 88.26,
+    "risk_per_share": 3.4,
+    "rr": 2,
+    "stop_pct": 4.17,
+    "max_chase_price": 82.6,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 81.47,
+    "rsi": 45.39,
+    "atr": 2.26,
+    "atr_pct": 2.78,
+    "rvol": 0.6,
+    "turnover": 1821373342.56,
+    "excess_63": -0.12,
+    "ret_63": -0.04,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "sector": "Financials",
+   "score": 51.3,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 9.6,
+    "technical": 4,
+    "volume": 9,
+    "risk_reward": 8.5
+   },
+   "plan": {
+    "entry": 1860.1,
+    "stop": 1734.93,
+    "target": 1992.9,
+    "risk_per_share": 125.17,
+    "rr": 1.06,
+    "stop_pct": 6.73,
+    "max_chase_price": 1882.23,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "R/R 1.1 < 1.5",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 53 healthy"
+   ],
+   "metrics": {
+    "close": 1860.1,
+    "rsi": 53.13,
+    "atr": 44.27,
+    "atr_pct": 2.38,
+    "rvol": 0.52,
+    "turnover": 1860799165.17,
+    "excess_63": -0.07,
+    "ret_63": 0.01,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "DABUR",
+   "sector": "FMCG",
+   "score": 50.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.8,
+    "relative_strength": 7.4,
+    "technical": 2,
+    "volume": 7,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 394.05,
+    "stop": 379.55,
+    "target": 423.05,
+    "risk_per_share": 14.5,
+    "rr": 2,
+    "stop_pct": 3.68,
+    "max_chase_price": 398.88,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 394.05,
+    "rsi": 47.2,
+    "atr": 9.67,
+    "atr_pct": 2.45,
+    "rvol": 0.71,
+    "turnover": 728298508,
+    "excess_63": -0.05,
+    "ret_63": 0.03,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "sector": "Consumer",
+   "score": 50.6,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.3,
+    "relative_strength": 7.6,
+    "technical": 2,
+    "volume": 7,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 2536.7,
+    "stop": 2453.85,
+    "target": 2702.4,
+    "risk_per_share": 82.85,
+    "rr": 2,
+    "stop_pct": 3.27,
+    "max_chase_price": 2564.32,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 2536.7,
+    "rsi": 47.23,
+    "atr": 55.23,
+    "atr_pct": 2.18,
+    "rvol": 1.13,
+    "turnover": 1619225225.8,
+    "excess_63": -0.03,
+    "ret_63": 0.05,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "SBILIFE",
+   "sector": "Financials",
+   "score": 50.3,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 10.4,
+    "technical": 4,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 1809.7,
+    "stop": 1748.98,
+    "target": 1931.14,
+    "risk_per_share": 60.72,
+    "rr": 2,
+    "stop_pct": 3.36,
+    "max_chase_price": 1829.94,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 52 healthy"
+   ],
+   "metrics": {
+    "close": 1809.7,
+    "rsi": 52.23,
+    "atr": 40.48,
+    "atr_pct": 2.24,
+    "rvol": 0.89,
+    "turnover": 1643583849.4,
+    "excess_63": -0.02,
+    "ret_63": 0.07,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "sector": "Auto",
+   "score": 50.3,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.9,
+    "relative_strength": 4.3,
+    "technical": 5,
+    "volume": 7,
+    "risk_reward": 11.1
+   },
+   "plan": {
+    "entry": 10351,
+    "stop": 9920.24,
+    "target": 11140.16,
+    "risk_per_share": 430.76,
+    "rr": 1.83,
+    "stop_pct": 4.16,
+    "max_chase_price": 10482.53,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "MACD bullish"
+   ],
+   "metrics": {
+    "close": 10351,
+    "rsi": 46.68,
+    "atr": 263.05,
+    "atr_pct": 2.54,
+    "rvol": 0.69,
+    "turnover": 4393404354.5,
+    "excess_63": -0.19,
+    "ret_63": -0.11,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "sector": "Infra/Capital Goods",
+   "score": 50.2,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.2,
+    "relative_strength": 9.3,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 1825.4,
+    "stop": 1765.92,
+    "target": 1944.37,
+    "risk_per_share": 59.48,
+    "rr": 2,
+    "stop_pct": 3.26,
+    "max_chase_price": 1845.23,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 1825.4,
+    "rsi": 38.62,
+    "atr": 39.66,
+    "atr_pct": 2.17,
+    "rvol": 0.9,
+    "turnover": 3900791126.36,
+    "excess_63": -0.02,
+    "ret_63": 0.06,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "sector": "Financials",
+   "score": 50.1,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 7.8,
+    "technical": 5,
+    "volume": 6,
+    "risk_reward": 11.1
+   },
+   "plan": {
+    "entry": 1760.6,
+    "stop": 1689.13,
+    "target": 1892.26,
+    "risk_per_share": 71.47,
+    "rr": 1.84,
+    "stop_pct": 4.06,
+    "max_chase_price": 1782.54,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "above EMA50/200"
+   ],
+   "metrics": {
+    "close": 1760.6,
+    "rsi": 49.53,
+    "atr": 43.89,
+    "atr_pct": 2.49,
+    "rvol": 1.19,
+    "turnover": 2499798292.21,
+    "excess_63": -0.08,
+    "ret_63": 0,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "sector": "Infra/Capital Goods",
+   "score": 49.8,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.2,
+    "relative_strength": 0.9,
+    "technical": 5,
+    "volume": 7,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 4251.4,
+    "stop": 4082.33,
+    "target": 4589.55,
+    "risk_per_share": 169.07,
+    "rr": 2,
+    "stop_pct": 3.98,
+    "max_chase_price": 4307.76,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "MACD bullish"
+   ],
+   "metrics": {
+    "close": 4251.4,
+    "rsi": 46.9,
+    "atr": 112.72,
+    "atr_pct": 2.65,
+    "rvol": 1.06,
+    "turnover": 1977656387.97,
+    "excess_63": -0.22,
+    "ret_63": -0.14,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "DMART",
+   "sector": "Consumer",
+   "score": 48.4,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.3,
+    "relative_strength": 3.7,
+    "technical": 4,
+    "volume": 7,
+    "risk_reward": 11.4
+   },
+   "plan": {
+    "entry": 3553,
+    "stop": 3425.8,
+    "target": 3797.77,
+    "risk_per_share": 127.2,
+    "rr": 1.92,
+    "stop_pct": 3.58,
+    "max_chase_price": 3593.79,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 54 healthy"
+   ],
+   "metrics": {
+    "close": 3553,
+    "rsi": 54.05,
+    "atr": 81.59,
+    "atr_pct": 2.3,
+    "rvol": 0.58,
+    "turnover": 1039324919,
+    "excess_63": -0.13,
+    "ret_63": -0.04,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "COALINDIA",
+   "sector": "Energy",
+   "score": 47.7,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 3,
+    "technical": 7,
+    "volume": 7,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 388.15,
+    "stop": 378.58,
+    "target": 407.29,
+    "risk_per_share": 9.57,
+    "rr": 2,
+    "stop_pct": 2.47,
+    "max_chase_price": 391.34,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "MACD bullish",
+    "momentum rising"
+   ],
+   "metrics": {
+    "close": 388.15,
+    "rsi": 46.28,
+    "atr": 6.38,
+    "atr_pct": 1.64,
+    "rvol": 0.69,
+    "turnover": 2819838376.78,
+    "excess_63": -0.16,
+    "ret_63": -0.08,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TATAMOTORS",
+   "sector": "Auto",
+   "score": 47.3,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.9,
+    "relative_strength": 0.7,
+    "technical": 3,
+    "volume": 9,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 257.1,
+    "stop": 246.07,
+    "target": 279.15,
+    "risk_per_share": 11.03,
+    "rr": 2,
+    "stop_pct": 4.29,
+    "max_chase_price": 260.78,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "MACD bullish"
+   ],
+   "metrics": {
+    "close": 257.1,
+    "rsi": 43.12,
+    "atr": 7.35,
+    "atr_pct": 2.86,
+    "rvol": 1.16,
+    "turnover": 2092218188.23,
+    "excess_63": -0.23,
+    "ret_63": -0.15,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TITAN",
+   "sector": "Consumer",
+   "score": 47,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.3,
+    "relative_strength": 7,
+    "technical": 2,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 4662.6,
+    "stop": 4490.71,
+    "target": 5006.37,
+    "risk_per_share": 171.89,
+    "rr": 2,
+    "stop_pct": 3.69,
+    "max_chase_price": 4719.9,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 4662.6,
+    "rsi": 46.39,
+    "atr": 114.59,
+    "atr_pct": 2.46,
+    "rvol": 0.91,
+    "turnover": 4900574839.56,
+    "excess_63": -0.13,
+    "ret_63": -0.05,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "GODREJCP",
+   "sector": "FMCG",
+   "score": 46.2,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.8,
+    "relative_strength": 5.7,
+    "technical": 2,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 889.6,
+    "stop": 853.18,
+    "target": 962.43,
+    "risk_per_share": 36.42,
+    "rr": 2,
+    "stop_pct": 4.09,
+    "max_chase_price": 901.74,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 889.6,
+    "rsi": 45.96,
+    "atr": 24.28,
+    "atr_pct": 2.73,
+    "rvol": 1.41,
+    "turnover": 1179980163.28,
+    "excess_63": -0.05,
+    "ret_63": 0.03,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "sector": "Financials",
+   "score": 45.3,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 2.4,
+    "technical": 0,
+    "volume": 13,
+    "risk_reward": 9.7
+   },
+   "plan": {
+    "entry": 889,
+    "stop": 848.24,
+    "target": 970.51,
+    "risk_per_share": 40.76,
+    "rr": 2,
+    "stop_pct": 4.58,
+    "max_chase_price": 902.59,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 889,
+    "rsi": 41.21,
+    "atr": 27.17,
+    "atr_pct": 3.06,
+    "rvol": 7.32,
+    "turnover": 6093529508.04,
+    "excess_63": -0.17,
+    "ret_63": -0.09,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "POWERGRID",
+   "sector": "Energy",
+   "score": 45.2,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 6.5,
+    "technical": 4,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 266.4,
+    "stop": 257.42,
+    "target": 284.35,
+    "risk_per_share": 8.98,
+    "rr": 2,
+    "stop_pct": 3.37,
+    "max_chase_price": 269.39,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 52 healthy"
+   ],
+   "metrics": {
+    "close": 266.4,
+    "rsi": 52.06,
+    "atr": 5.98,
+    "atr_pct": 2.25,
+    "rvol": 0.59,
+    "turnover": 2569095705.19,
+    "excess_63": -0.07,
+    "ret_63": 0.01,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "NTPC",
+   "sector": "Energy",
+   "score": 42.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 5.4,
+    "technical": 4,
+    "volume": 4,
+    "risk_reward": 10.5
+   },
+   "plan": {
+    "entry": 322.55,
+    "stop": 310.72,
+    "target": 342.16,
+    "risk_per_share": 11.83,
+    "rr": 1.66,
+    "stop_pct": 3.67,
+    "max_chase_price": 325.82,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "RSI 52 healthy"
+   ],
+   "metrics": {
+    "close": 322.55,
+    "rsi": 52.29,
+    "atr": 6.54,
+    "atr_pct": 2.03,
+    "rvol": 0.92,
+    "turnover": 3041682011.62,
+    "excess_63": -0.09,
+    "ret_63": -0.01,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "sector": "Realty/Cement",
+   "score": 42.5,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 10.5,
+    "relative_strength": 1.3,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 341,
+    "stop": 326.75,
+    "target": 369.5,
+    "risk_per_share": 14.25,
+    "rr": 2,
+    "stop_pct": 4.18,
+    "max_chase_price": 345.75,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 341,
+    "rsi": 28.82,
+    "atr": 9.5,
+    "atr_pct": 2.79,
+    "rvol": 1.68,
+    "turnover": 653890991.15,
+    "excess_63": -0.19,
+    "ret_63": -0.11,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ASHOKLEY",
+   "sector": "Auto",
+   "score": 42.1,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.9,
+    "relative_strength": 3.5,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 146.57,
+    "stop": 140.43,
+    "target": 158.85,
+    "risk_per_share": 6.14,
+    "rr": 2,
+    "stop_pct": 4.19,
+    "max_chase_price": 148.62,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 146.57,
+    "rsi": 39.17,
+    "atr": 4.09,
+    "atr_pct": 2.79,
+    "rvol": 0.74,
+    "turnover": 2474946814.86,
+    "excess_63": -0.14,
+    "ret_63": -0.06,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "HAVELLS",
+   "sector": "Consumer",
+   "score": 42.1,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 7.3,
+    "relative_strength": 4.1,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 1073,
+    "stop": 1031.89,
+    "target": 1155.21,
+    "risk_per_share": 41.11,
+    "rr": 2,
+    "stop_pct": 3.83,
+    "max_chase_price": 1086.7,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 1073,
+    "rsi": 38.33,
+    "atr": 27.4,
+    "atr_pct": 2.55,
+    "rvol": 0.65,
+    "turnover": 632608886.47,
+    "excess_63": -0.1,
+    "ret_63": -0.02,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "SAIL",
+   "sector": "Metals",
+   "score": 41.1,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 1.8,
+    "relative_strength": 2.6,
+    "technical": 0,
+    "volume": 10,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 157.17,
+    "stop": 150.83,
+    "target": 169.86,
+    "risk_per_share": 6.34,
+    "rr": 2,
+    "stop_pct": 4.04,
+    "max_chase_price": 159.28,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 157.17,
+    "rsi": 41.43,
+    "atr": 4.23,
+    "atr_pct": 2.69,
+    "rvol": 1.66,
+    "turnover": 1827989607.03,
+    "excess_63": -0.18,
+    "ret_63": -0.09,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "JINDALSTEL",
+   "sector": "Metals",
+   "score": 40.8,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 1.8,
+    "relative_strength": 6.3,
+    "technical": 2,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 1099.3,
+    "stop": 1057.75,
+    "target": 1182.39,
+    "risk_per_share": 41.55,
+    "rr": 2,
+    "stop_pct": 3.78,
+    "max_chase_price": 1113.15,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 1099.3,
+    "rsi": 45.56,
+    "atr": 27.7,
+    "atr_pct": 2.52,
+    "rvol": 1.37,
+    "turnover": 781498267.5,
+    "excess_63": -0.08,
+    "ret_63": 0,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "RELIANCE",
+   "sector": "Energy",
+   "score": 39.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 5.2,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 1246,
+    "stop": 1204.96,
+    "target": 1328.08,
+    "risk_per_share": 41.04,
+    "rr": 2,
+    "stop_pct": 3.29,
+    "max_chase_price": 1259.68,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 1246,
+    "rsi": 33.38,
+    "atr": 27.36,
+    "atr_pct": 2.2,
+    "rvol": 0.84,
+    "turnover": 22049886702.94,
+    "excess_63": -0.08,
+    "ret_63": 0,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TATAPOWER",
+   "sector": "Energy",
+   "score": 39.7,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 2,
+    "technical": 3,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 322.95,
+    "stop": 313.15,
+    "target": 342.55,
+    "risk_per_share": 9.8,
+    "rr": 2,
+    "stop_pct": 3.04,
+    "max_chase_price": 326.22,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "MACD bullish"
+   ],
+   "metrics": {
+    "close": 322.95,
+    "rsi": 39.37,
+    "atr": 6.53,
+    "atr_pct": 2.02,
+    "rvol": 0.93,
+    "turnover": 1693654839.14,
+    "excess_63": -0.19,
+    "ret_63": -0.1,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "PFC",
+   "sector": "Financials",
+   "score": 39.4,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 1.5,
+    "technical": 0,
+    "volume": 6,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 315.3,
+    "stop": 305.22,
+    "target": 335.47,
+    "risk_per_share": 10.08,
+    "rr": 2,
+    "stop_pct": 3.2,
+    "max_chase_price": 318.66,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 315.3,
+    "rsi": 41.9,
+    "atr": 6.72,
+    "atr_pct": 2.13,
+    "rvol": 1.12,
+    "turnover": 1753067753.44,
+    "excess_63": -0.17,
+    "ret_63": -0.09,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "TATASTEEL",
+   "sector": "Metals",
+   "score": 39.2,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 1.8,
+    "relative_strength": 1.7,
+    "technical": 5,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 163.04,
+    "stop": 157.51,
+    "target": 174.09,
+    "risk_per_share": 5.53,
+    "rr": 2,
+    "stop_pct": 3.39,
+    "max_chase_price": 164.88,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "MACD bullish",
+    "momentum rising"
+   ],
+   "metrics": {
+    "close": 163.04,
+    "rsi": 42.76,
+    "atr": 3.68,
+    "atr_pct": 2.26,
+    "rvol": 0.65,
+    "turnover": 4521698988.93,
+    "excess_63": -0.19,
+    "ret_63": -0.11,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "JIOFIN",
+   "sector": "Financials",
+   "score": 38.7,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 2.8,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 210.12,
+    "stop": 203.75,
+    "target": 222.87,
+    "risk_per_share": 6.37,
+    "rr": 2,
+    "stop_pct": 3.03,
+    "max_chase_price": 212.24,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 210.12,
+    "rsi": 36.63,
+    "atr": 4.25,
+    "atr_pct": 2.02,
+    "rvol": 1.48,
+    "turnover": 2229168583.12,
+    "excess_63": -0.15,
+    "ret_63": -0.07,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ONGC",
+   "sector": "Energy",
+   "score": 38,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 3.3,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 217,
+    "stop": 211.92,
+    "target": 227.17,
+    "risk_per_share": 5.08,
+    "rr": 2,
+    "stop_pct": 2.34,
+    "max_chase_price": 218.69,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 217,
+    "rsi": 39.64,
+    "atr": 3.39,
+    "atr_pct": 1.56,
+    "rvol": 0.84,
+    "turnover": 2315240444.64,
+    "excess_63": -0.16,
+    "ret_63": -0.08,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "NMDC",
+   "sector": "Metals",
+   "score": 37.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 1.8,
+    "relative_strength": 0.4,
+    "technical": 5,
+    "volume": 4,
+    "risk_reward": 11.7
+   },
+   "plan": {
+    "entry": 66.95,
+    "stop": 65.08,
+    "target": 70.68,
+    "risk_per_share": 1.87,
+    "rr": 2,
+    "stop_pct": 2.79,
+    "max_chase_price": 67.57,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [
+    "MACD bullish",
+    "momentum rising"
+   ],
+   "metrics": {
+    "close": 66.95,
+    "rsi": 44.12,
+    "atr": 1.24,
+    "atr_pct": 1.86,
+    "rvol": 0.59,
+    "turnover": 570240635.44,
+    "excess_63": -0.25,
+    "ret_63": -0.17,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "RECLTD",
+   "sector": "Financials",
+   "score": 36.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 2.2,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 10.5
+   },
+   "plan": {
+    "entry": 286.5,
+    "stop": 274.73,
+    "target": 305.92,
+    "risk_per_share": 11.77,
+    "rr": 1.65,
+    "stop_pct": 4.11,
+    "max_chase_price": 289.74,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 286.5,
+    "rsi": 42.91,
+    "atr": 6.47,
+    "atr_pct": 2.26,
+    "rvol": 0.7,
+    "turnover": 680864569.38,
+    "excess_63": -0.16,
+    "ret_63": -0.08,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "MUTHOOTFIN",
+   "sector": "Financials",
+   "score": 35,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 5.2,
+    "relative_strength": 1.1,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 9.7
+   },
+   "plan": {
+    "entry": 2465,
+    "stop": 2353.99,
+    "target": 2687.03,
+    "risk_per_share": 111.01,
+    "rr": 2,
+    "stop_pct": 4.5,
+    "max_chase_price": 2502,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 2465,
+    "rsi": 40.27,
+    "atr": 74.01,
+    "atr_pct": 3,
+    "rvol": 0.8,
+    "turnover": 2749231959.66,
+    "excess_63": -0.19,
+    "ret_63": -0.11,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "sector": "Energy",
+   "score": 32.9,
+   "rating": "Reject",
+   "setup": "None",
+   "breakdown": {
+    "regime": 15,
+    "sector": 4,
+    "relative_strength": 0.2,
+    "technical": 0,
+    "volume": 4,
+    "risk_reward": 9.7
+   },
+   "plan": {
+    "entry": 1122.9,
+    "stop": 1065.17,
+    "target": 1238.37,
+    "risk_per_share": 57.73,
+    "rr": 2,
+    "stop_pct": 5.14,
+    "max_chase_price": 1142.14,
+    "trigger": "none"
+   },
+   "filters_failed": [
+    "below EMA50",
+    "lagging Nifty 200",
+    "no valid setup"
+   ],
+   "reasons": [],
+   "metrics": {
+    "close": 1122.9,
+    "rsi": 27.2,
+    "atr": 38.49,
+    "atr_pct": 3.43,
+    "rvol": 0.67,
+    "turnover": 3180719942.9,
+    "excess_63": -0.2,
+    "ret_63": -0.12,
+    "last_date": "2026-12-18"
+   },
+   "sizing": null
+  }
+ ],
+ "warnings": [
+  "VEDL: <210 bars, skipped"
+ ],
+ "config": {
+  "capital": 50000,
+  "riskPerTradePct": 1,
+  "maxPositions": 5,
+  "maxPositionPct": 20,
+  "maxSectorPositions": 2,
+  "maxTotalExposurePct": 80,
+  "minMedianTurnover": 50000000,
+  "minRR": 1.5,
+  "maxRSI": 80,
+  "historyDays": 400,
+  "strong": 85,
+  "watch": 75,
+  "observe": 60,
+  "maxChaseATR": 0.5,
+  "benchmarks": {
+   "regimePrimary": "NIFTY 50",
+   "regimeSecondary": "NIFTY 500",
+   "rs": "NIFTY 200"
+  }
+ },
+ "disclaimer": "Decision-support only, not investment advice. Thresholds are proposed, not statistically validated. Backtest and paper-trade before risking capital."
+}

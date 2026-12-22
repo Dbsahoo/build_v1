@@ -1,0 +1,25 @@
+{
+  "name": "algotradebot",
+  "version": "0.2.0",
+  "type": "module",
+  "bin": {
+    "algotradebot": "src/cli.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "doctor": "node src/cli.js doctor",
+    "login": "node src/cli.js login",
+    "scan": "node src/cli.js scan",
+    "watch": "node src/cli.js watch",
+    "demo": "node src/cli.js scan --demo",
+    "test": "node --test test/engine.test.js test/intraday.test.js test/paper.test.js test/paper.manual.test.js test/preopen.test.js test/db.test.js",
+    "dashboard": "node src/cli.js dashboard",
+    "backtest": "node src/cli.js backtest --source yahoo",
+    "paper": "node src/cli.js paper"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  }
+}

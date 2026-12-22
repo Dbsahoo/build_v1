@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlgoTradeBOT – Indian Equity Intelligence</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side">
+    <div class="brand"><span class="logo">A</span><span>AlgoTradeBOT</span></div>
+    <nav id="nav"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="title"><b>AlgoTradeBOT</b> <span>– Indian Equity Intelligence</span></div>
+      <input id="search" class="search" type="search" placeholder="Search stock (e.g. TITAN) and press Enter" aria-label="Search stocks" list="symlist">
+      <datalist id="symlist"></datalist>
+      <span class="badge" id="live"></span>
+      <select class="sel" id="exch" aria-label="Exchange"><option>NSE</option></select>
+      <button class="icon" id="bell" title="Alerts" aria-label="Alerts">🔔<i id="bellN" hidden></i></button>
+      <span class="avatar" id="avatar" title="Kite account">?</span>
+      <button class="icon" id="logout" title="Sign out" aria-label="Sign out">⏻</button>
+    </header>
+    <main id="view" tabindex="-1"></main>
+    <footer class="disc" id="disc"></footer>
+  </div>
+</div>
+<div id="modal" class="modal" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>
